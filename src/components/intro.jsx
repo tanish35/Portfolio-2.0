@@ -36,7 +36,7 @@ const Intro = forwardRef(({ scrollIndicatorHidden }, ref) => {
         <div className="space-y-4">
           <div className="flex flex-col sm:flex-row gap-5 sm:gap-x-4 font-gotham-bold">
             <Image
-              src="/svgs/logo.webp"
+              src="/favicon/aizen.jpg"
               width={150}
               height={150}
               alt="Me"
