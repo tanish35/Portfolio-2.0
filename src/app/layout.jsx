@@ -55,8 +55,14 @@ export const metadata = {
       "max-video-preview": -1,
     },
   },
+  manifest: "/favicon/site.webmanifest",
   icons: {
     icon: [
+      {
+        type: "image/x-icon",
+        sizes: "16x16 32x32 48x48",
+        url: "/favicon/favicon.ico",
+      },
       {
         rel: "icon",
         type: "image/png",
@@ -70,25 +76,10 @@ export const metadata = {
         url: "/favicon/favicon-32x32.png",
       },
     ],
-    appleTouchIcon: [
+    apple: [
       {
-        rel: "apple-touch-icon",
         sizes: "180x180",
         url: "/favicon/apple-touch-icon.png",
-      },
-    ],
-    android: [
-      {
-        rel: "icon",
-        type: "image/png",
-        sizes: "192x192",
-        url: "/favicon/android-chrome-192x192.png",
-      },
-      {
-        rel: "icon",
-        type: "image/png",
-        sizes: "512x512",
-        url: "/favicon/android-chrome-512x512.png",
       },
     ],
   },
